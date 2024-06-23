@@ -14,9 +14,9 @@
 ## Documentation Sections
 
 * **[[Development Diary|Development-Diary]]:** Regular updates and reflections on the project's progress, challenges, and solutions.
-    Architecture Decisions: Documentation of the key architectural decisions and the rationale behind them.
-    Guides and Tutorials: Detailed guides and tutorials on specific processes or features within the project.
+* **[[Architecture Decisions|Architecture-Decisions]]:** Documentation of the key architectural decisions and the rationale behind them.
+* **[[Guides and Tutorials|Guides-and-Tutorials]]:** Detailed guides and tutorials on specific processes or features within the project.
 
-Contributing
+## Contributing
 
 We welcome contributions from the community. Whether you are helping fix bugs, proposing new features, or improving documentation, we appreciate your interest and involvement. Please see our contribution guidelines for more information on getting started.
